@@ -137,6 +137,8 @@ export const AppDetailsPage: React.FC = () => {
               {isMobile ? (
                 <a
                   href={project.apkUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   download={project.apkDownloadFilename}
                   className="inline-flex w-fit items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#39FF88] px-5 py-3 text-sm font-bold text-[#050505] shadow-[0_0_24px_rgba(57,255,136,0.28)] transition-all hover:bg-[#52ff98] hover:shadow-[0_0_32px_rgba(57,255,136,0.45)]"
                 >

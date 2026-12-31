@@ -12,8 +12,8 @@ export const MOBILE_APPS: MobileAppProject[] = [
     shortDescription:
       'A modern cafe and coffee shop mobile application enabling customers to discover beverages, customize drinks, manage carts, and place orders seamlessly.',
     logo: '/projects/friends-cafe/logo.png',
-    apkUrl: '/projects/friends-cafe/app.apk',
-    apkDownloadFilename: 'Friends-Cafe-App.apk',
+    apkUrl: 'https://github.com/Skadekar2703/Freelance-Portfolio/releases/latest/download/Friends-Cafe.apk',
+    apkDownloadFilename: 'Friends-Cafe.apk',
     techStack: ['Flutter', 'Dart', 'Node.js', 'MongoDB'],
     techArchitecture: [
       {
@@ -105,8 +105,8 @@ export const MOBILE_APPS: MobileAppProject[] = [
     shortDescription:
       'A native Android nursery and gardening app helping customers explore indoor and outdoor plants, browse essentials, manage carts, and place orders.',
     logo: '/projects/nursery/logo.png',
-    apkUrl: '/projects/nursery/app.apk',
-    apkDownloadFilename: 'NatureNest-Nursery.apk',
+    apkUrl: 'https://github.com/Skadekar2703/Freelance-Portfolio/releases/latest/download/Nursery.apk',
+    apkDownloadFilename: 'Nursery.apk',
     techStack: ['Kotlin', 'Jetpack Compose', 'Firebase', 'Cloud Firestore'],
     techArchitecture: [
       {
@@ -207,8 +207,8 @@ export const MOBILE_APPS: MobileAppProject[] = [
     shortDescription:
       'A grocery delivery mobile app simplifying everyday shopping for fresh fruits, vegetables, and essentials with category browsing, offers, and cart management.',
     logo: '/projects/veggie-grocery/logo.png',
-    apkUrl: '/projects/veggie-grocery/app.apk',
-    apkDownloadFilename: 'Vegie-Fresh-Grocery.apk',
+    apkUrl: 'https://github.com/Skadekar2703/Freelance-Portfolio/releases/latest/download/veggie-Grocery.apk',
+    apkDownloadFilename: 'veggie-Grocery.apk',
     techStack: ['Flutter', 'Dart', 'Node.js', 'MongoDB'],
     techArchitecture: [
       {
@@ -328,8 +328,8 @@ export const MOBILE_APPS: MobileAppProject[] = [
     shortDescription:
       'A winter-wear fashion e-commerce app for browsing sweaters, hoodies, and sweatshirts with wishlists, seasonal promotions, and structured checkout.',
     logo: '/projects/winter-cloth/logo.jpg',
-    apkUrl: '/projects/winter-cloth/app.apk',
-    apkDownloadFilename: 'THREADS-Winter-Wear.apk',
+    apkUrl: 'https://github.com/Skadekar2703/Freelance-Portfolio/releases/latest/download/winter-cloth.apk',
+    apkDownloadFilename: 'winter-cloth.apk',
     techStack: ['Flutter', 'Dart', 'Laravel', 'MySQL'],
     techArchitecture: [
       {

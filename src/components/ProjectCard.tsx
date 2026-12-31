@@ -84,6 +84,8 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         {isMobile ? (
           <a
             href={project.apkUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             download={project.apkDownloadFilename}
             className="inline-flex items-center gap-1.5 rounded-full border border-[#39FF88]/35 bg-[#39FF88]/10 px-3.5 py-1.5 text-xs font-semibold text-[#39FF88] transition-all hover:bg-[#39FF88] hover:text-[#050505]"
           >
