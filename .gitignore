@@ -1,0 +1,29 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Android signing credentials
+keystore/
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# APK files - upload separately to GitHub Releases
+*.apk
+# TypeScript build cache
+*.tsbuildinfo
